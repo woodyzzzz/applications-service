@@ -1,5 +1,5 @@
 const isProjectRegionWales = (regions) => {
-	return regions.includes('wales');
+	return Array.isArray(regions) && regions.includes('wales');
 };
 
 module.exports = { isProjectRegionWales };

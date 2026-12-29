@@ -10,4 +10,9 @@ describe('isProjectRegionWales', () => {
 		const regions = ['not_wales', 'south_east'];
 		expect(isProjectRegionWales(regions)).toBe(false);
 	});
+
+	it('returns false when regions is missing', () => {
+		expect(isProjectRegionWales(undefined)).toBe(false);
+		expect(isProjectRegionWales(null)).toBe(false);
+	});
 });
